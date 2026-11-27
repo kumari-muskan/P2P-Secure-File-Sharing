@@ -21,6 +21,10 @@ signaling (room creation, SDP/ICE relay) and never sees file content.
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the module breakdown and core design rules,
 and [PROGRESS.md](PROGRESS.md) for the phase roadmap and current status.
 
+## System Architecture
+
+![System Architecture](docs/architecture.png)
+
 ## How to Run
 
 ### Server (Node/Express/Socket.io)
