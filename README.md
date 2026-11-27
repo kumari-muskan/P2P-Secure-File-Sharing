@@ -6,7 +6,7 @@ signaling (room creation, SDP/ICE relay) and never sees file content.
 
 ## Team
 
-- Muskan Kumari (EN23CS301641)
+- Muskan Kumari 
 - Khyati Jain
 
 ## Tech Stack
